@@ -1,11 +1,8 @@
+```gitignore
 .gradle/
 build/
-out/
+*.tmp
 *.log
-src/manual/
-tmp-*/
-*.iml
-*.ipr
-*.iws
-javap-*.txt
-.idea/workspace.xml
+.DS_Store
+Thumbs.db
+```
