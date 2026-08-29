@@ -1,0 +1,19 @@
+[
+{
+  "modid": "vape",
+  "name": "Vape",
+  "description": "Vape 4.21 Client for Minecraft 1.8.9 Forge",
+  "version": "4.21-forge-1.8.9",
+  "mcversion": "1.8.9",
+  "url": "",
+  "updateUrl": "",
+  "credits": "",
+  "author": "",
+  "logoFile": "",
+  "logoBlur": true,
+  "useDependencyInformation": false,
+  "requiredMods": [],
+  "dependencies": ["required-after:Forge@[10.13.4.2318,)"],
+  "dependants": []
+}
+]
