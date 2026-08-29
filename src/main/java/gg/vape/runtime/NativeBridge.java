@@ -213,6 +213,10 @@ public class NativeBridge {
         return forgeAbsent;
     }
 
+    public static void setForgeAbsent(boolean value) {
+        forgeAbsent = value;
+    }
+
     //Translate
     public static double[] trn(double worldX, double worldY, double worldZ) {
         FloatBuffer modelViewMatrix = BufferUtils.createFloatBuffer(16);
